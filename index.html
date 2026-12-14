@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WestYol | Your road to the US market</title>
+<meta name="description" content="WestYol launches companies from Türkiye, Azerbaijan and Central Asia in the US: company setup, Amazon, warehousing, customs and sales. Based in Los Angeles. English, Türkçe, Azərbaycanca, Русский.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d5c63'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='800' font-size='16' fill='%23ff5b2e' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a serious firm, warm to founders abroad
+   IDEA a trade route chart: the road west from the Turkic world to Los Angeles
+   PICTURE wide sea band with a vermilion route through Tashkent, Almaty, Baku, Istanbul arcing to LA at sunset
+   COLOUR deep sea teal ground, white, vermilion route and buttons, sand for the sun
+   TYPE Inter Tight 800 display + Inter text
+   LAYOUT laptop: nav, title with figures at right, route full width beneath; phone: title, route, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1516);--ink:light-dark(#10201f,#e9efee);--soft:light-dark(#4d5e5c,#9fb1ae);--line:light-dark(#dbe4e2,#24302f);--sea:#0d5c63;--sea2:#0a4a50;--route:#ff5b2e;--sand:#ffd08a;--card:light-dark(#f2f6f5,#151f20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.in{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--sea);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px);padding-bottom:0}
+nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font:800 24px "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none;margin-right:auto}
+.logo b{color:var(--route)}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+.links a{text-decoration:none;opacity:.85;font-weight:500}
+.links a:hover{opacity:1;text-decoration:underline}
+.lang{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;font:600 13px Inter,sans-serif;padding:8px 11px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--sea)}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end;margin-top:clamp(40px,6vw,84px)}
+.top h1{font-size:clamp(40px,5.6vw,68px);font-weight:800;max-width:13ch}
+.lede{font-size:18px;margin-top:18px;max-width:58ch;color:#d9ecec}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.p{background:var(--route);color:#fff}
+.btn.p:hover{background:#e84a1f}
+.btn.g{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.facts{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.3)}
+.facts div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.3);display:flex;gap:14px;align-items:baseline}
+.facts strong{font:800 30px "Inter Tight",sans-serif;min-width:2.4em;white-space:nowrap;color:var(--sand)}
+.facts span{color:#d9ecec}
+.fig{position:relative;height:clamp(240px,30vw,360px);margin-top:28px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:600 14px Inter,sans-serif;fill:#fff;paint-order:stroke;stroke:var(--sea);stroke-width:4px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.sec-head p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.svc .n{font:800 15px "Inter Tight",sans-serif;color:var(--route)}
+.svc p{color:var(--soft)}
+.price{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font:700 22px "Inter Tight",sans-serif;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.steps li{list-style:none;padding:0 20px 0 0;position:relative}
+.steps ol{display:contents}
+.dot{width:22px;height:22px;border-radius:50%;background:var(--route);border:5px solid var(--bg);box-shadow:0 0 0 2px var(--route);margin-bottom:18px;position:relative;z-index:1}
+.steps::before{content:"";position:absolute;left:0;right:0;top:10px;border-top:2px dashed var(--route);opacity:.5}
+.steps h3{margin-bottom:8px}
+.steps p{color:var(--soft)}
+.why{background:var(--sea);color:#fff}
+.why .sec-head p{color:#cfe5e5}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}
+.grid4 div{border-top:2px solid var(--sand);padding-top:16px}
+.grid4 p{color:#d9ecec;margin-top:8px;max-width:48ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-weight:600;background:var(--card)}
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.who p{color:var(--soft);margin-top:12px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:start}
+.contact .mail{margin-top:20px;font-weight:600;font-size:18px;overflow-wrap:anywhere}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+label.w{grid-column:1/-1}
+input,textarea{font:16px Inter,sans-serif;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+input:focus,textarea:focus{outline:2px solid var(--route);outline-offset:1px}
+textarea{min-height:120px;resize:vertical}
+form .btn{grid-column:1/-1;justify-self:start}
+.ok{grid-column:1/-1;padding:14px;border-radius:8px;background:color-mix(in srgb,var(--route) 12%,transparent)}
+.ok a{font-weight:700;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.top,.contact,.who{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.steps::before{display:none}}
+@media(max-width:600px){.links{display:none}.grid4,form{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.facts strong{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.tok{display:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="in">
+    <nav>
+      <a class="logo" href="#top">West<b>Yol</b></a>
+      <div class="links"><a href="#services" data-i="nS">Services</a><a href="#how" data-i="nH">How it works</a><a href="#why" data-i="nW">Why us</a><a href="#contact" data-i="nC">Contact</a></div>
+      <div class="lang" id="lang"></div>
+    </nav>
+    <div class="top" id="top">
+      <div>
+        <h1 data-i="h1">Your road to the US market.</h1>
+        <p class="lede" data-i="lede">WestYol launches companies from Türkiye, Azerbaijan and Central Asia in America: company setup, Amazon, warehousing, customs and sales. Run from Los Angeles, in your language.</p>
+        <div class="btns"><a class="btn p" href="#contact" data-i="cta">Book a free call</a><a class="btn g" href="#services" data-i="cta2">See services</a></div>
+      </div>
+      <div class="facts">
+        <div><strong>LA</strong><span data-i="f1">Based in Los Angeles, next to the largest US ports</span></div>
+        <div><strong>4</strong><span data-i="f2">Languages: English, Türkçe, Azərbaycanca, Русский</span></div>
+        <div><strong>10 yrs</strong><span data-i="f3">Running a real business in the US</span></div>
+      </div>
+    </div>
+    <div class="fig" id="map" role="img" aria-label="Trade route from Tashkent, Almaty, Baku and Istanbul west to Los Angeles"></div>
+  </div>
+</header>
+
+<section class="band" id="services">
+  <div class="in">
+    <div class="sec-head"><h2 data-i="sH">Three ways we help</h2><p data-i="sP">Start with a check, launch with us, then let us run your US side every month.</p></div>
+    <div class="svc">
+      <article><span class="n">01</span><h3 data-i="s1t">Market-Entry Check</h3><p data-i="s1p"></p><div class="price" data-p="1500"></div></article>
+      <article><span class="n">02</span><h3 data-i="s2t">US Launch</h3><p data-i="s2p"></p><div class="price" data-p="3000"></div></article>
+      <article><span class="n">03</span><h3 data-i="s3t">Monthly Operator</h3><p data-i="s3p"></p><div class="price" data-p="1500" data-m="1"></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how" style="padding-top:0">
+  <div class="in">
+    <div class="sec-head"><h2 data-i="hH">How we work</h2></div>
+    <div class="steps"><ol id="steps"></ol></div>
+  </div>
+</section>
+
+<section class="band why" id="why">
+  <div class="in">
+    <div class="sec-head"><h2 data-i="wH">Why WestYol</h2><p data-i="wP">One partner on the American side who understands both worlds.</p></div>
+    <div class="grid4" id="why4"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in who">
+    <div><h2 data-i="oH">Who we work with</h2><p data-i="oP"></p></div>
+    <div class="chips" id="chips"></div>
+  </div>
+</section>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="in contact">
+    <div>
+      <h2 data-i="cH">Tell us about your product</h2>
+      <p style="color:var(--soft);margin-top:12px" data-i="cP"></p>
+      <p class="mail">toghrul@westyol.com</p>
+    </div>
+    <form id="form">
+      <label><span data-i="l1">Your name</span><input id="f-name" required autocomplete="name"></label>
+      <label><span data-i="l2">Company</span><input id="f-co" required autocomplete="organization"></label>
+      <label><span data-i="l3">Country</span><input id="f-country"></label>
+      <label><span data-i="l4">Email</span><input id="f-email" type="email" required autocomplete="email"></label>
+      <label class="w"><span data-i="l5">What do you make, and where do you sell today?</span><textarea id="f-msg"></textarea></label>
+      <button class="btn p" type="submit" data-i="send">Send</button>
+      <div class="ok" id="ok" hidden></div>
+    </form>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="in"><span>© 2026 WestYol LLC · <span data-i="loc">Los Angeles, California</span></span><span>westyol.com</span></div>
+</footer>
+
+<script>
+{
+const T={
+en:{nS:"Services",nH:"How it works",nW:"Why us",nC:"Contact",h1:"Your road to the US market.",lede:"WestYol launches companies from Türkiye, Azerbaijan and Central Asia in America: company setup, Amazon, warehousing, customs and sales. Run from Los Angeles, in your language.",cta:"Book a free call",cta2:"See services",f1:"Based in Los Angeles, next to the largest US ports",f2:"Languages: English, Türkçe, Azərbaycanca, Русский",f3:"Running a real business in the US",yrs:"10 yrs",
+sH:"Three ways we help",sP:"Start with a check, launch with us, then let us run your US side every month.",s1t:"Market-Entry Check",s1p:"Is your product ready for America? Rules, duties, competitors, landed cost and a 90-day plan.",s2t:"US Launch",s2p:"US company, EIN, bank account, Amazon seller account, brand registry, warehouse and customs, set up end to end.",s3t:"Monthly Operator",s3p:"We run your US side: stock, shipments, listings, ads and problems, with a clear report every month.",from:n=>"from $"+n.toLocaleString("en-US"),mo:"/mo",
+hH:"How we work",st:[["Diagnose","We talk through your product, the rules and the costs, in your language."],["Set up","Company, bank, Amazon, warehouse and customs, made ready."],["Launch","First shipment, English listings and first ads."],["Operate","Sales, stock and ads tracked every month, with a clear report."]],
+wH:"Why WestYol",wP:"One partner on the American side who understands both worlds.",w:[["We speak your language","Turkish, Azerbaijani, Russian and English. We know your culture and how you do business."],["We are on the ground","In Los Angeles, next to the largest ports in the United States."],["Real operations, not slides","Ten years running a real business in the US."],["Licensed partners","CPAs, attorneys and customs brokers handle the licensed work."]],
+oH:"Who we work with",oP:"Makers of food, textiles, home goods and cosmetics who are ready for the American market.",c:["Türkiye","Azerbaijan","Kazakhstan","Uzbekistan","Kyrgyzstan","Georgia"],
+cH:"Tell us about your product",cP:"We usually reply within one business day, in your language.",l1:"Your name",l2:"Company",l3:"Country",l4:"Email",l5:"What do you make, and where do you sell today?",send:"Send",ok:"Thank you! Click to send your message by email:",loc:"Los Angeles, California"},
+tr:{nS:"Hizmetler",nH:"Süreç",nW:"Neden biz",nC:"İletişim",h1:"Amerika pazarına giden yolunuz.",lede:"WestYol, Türkiye, Azerbaycan ve Orta Asya'dan şirketleri ABD pazarına taşır: şirket kuruluşu, Amazon, depo, gümrük ve satış. Los Angeles'tan, sizin dilinizde.",cta:"Ücretsiz görüşme",cta2:"Hizmetleri gör",f1:"Los Angeles merkezli, ABD'nin en büyük limanlarının yanında",f2:"Diller: English, Türkçe, Azərbaycanca, Русский",f3:"ABD'de gerçek bir işletme yönetme deneyimi",yrs:"10 yıl",
+sH:"Size nasıl yardımcı oluyoruz",sP:"Analizle başlayın, bizimle lansman yapın, ardından ABD tarafınızı her ay biz yönetelim.",s1t:"Pazara Giriş Analizi",s1p:"Ürününüz Amerika'ya hazır mı? Kurallar, gümrük vergileri, rakipler, toplam maliyet ve 90 günlük plan.",s2t:"ABD Lansmanı",s2p:"ABD şirketi, EIN, banka hesabı, Amazon satıcı hesabı, marka kaydı, depo ve gümrük: uçtan uca kurulum.",s3t:"Aylık Operasyon",s3p:"ABD tarafınızı biz yönetiriz: stok, sevkiyat, ürün sayfaları, reklamlar ve sorunlar; her ay net bir rapor.",from:n=>"$"+n.toLocaleString("tr-TR")+"'den başlayan",mo:"/ay",
+hH:"Nasıl çalışıyoruz",st:[["Teşhis","Ürününüzü, kuralları ve maliyetleri sizin dilinizde konuşuruz."],["Kurulum","Şirket, banka, Amazon, depo ve gümrük hazır hale gelir."],["Lansman","İlk sevkiyat, İngilizce ürün sayfaları ve ilk reklamlar."],["Operasyon","Satış, stok ve reklamlar her ay takip edilir, açık bir raporla."]],
+wH:"Neden WestYol",wP:"Amerika tarafında iki dünyayı da anlayan tek bir ortak.",w:[["Dilinizi konuşuyoruz","Türkçe, Azerbaycanca, Rusça ve İngilizce. Kültürünüzü ve iş yapış şeklinizi biliyoruz."],["Sahadayız","Los Angeles'tayız, ABD'nin en büyük limanlarının yanında."],["Sunum değil, gerçek operasyon","ABD'de on yıl boyunca gerçek bir işletme yönettik."],["Lisanslı ortaklar","Lisans gerektiren işleri mali müşavirler, avukatlar ve gümrük müşavirleri yürütür."]],
+oH:"Kiminle çalışıyoruz",oP:"Amerika pazarına hazır gıda, tekstil, ev ürünleri ve kozmetik üreticileri.",c:["Türkiye","Azerbaycan","Kazakistan","Özbekistan","Kırgızistan","Gürcistan"],
+cH:"Ürününüzü anlatın",cP:"Genellikle bir iş günü içinde, sizin dilinizde dönüş yapıyoruz.",l1:"Adınız",l2:"Şirket",l3:"Ülke",l4:"E-posta",l5:"Ne üretiyorsunuz ve bugün nerede satıyorsunuz?",send:"Gönder",ok:"Teşekkürler! Mesajınızı e-posta ile göndermek için tıklayın:",loc:"Los Angeles, Kaliforniya"},
+az:{nS:"Xidmətlər",nH:"Proses",nW:"Niyə biz",nC:"Əlaqə",h1:"ABŞ bazarına aparan yolunuz.",lede:"WestYol Türkiyə, Azərbaycan və Mərkəzi Asiya şirkətlərini ABŞ bazarına çıxarır: şirkət qeydiyyatı, Amazon, anbar, gömrük və satış. Los-Ancelesdən, sizin dilinizdə.",cta:"Pulsuz görüş",cta2:"Xidmətlərə bax",f1:"Los-Ancelesdə, ABŞ-ın ən böyük limanlarının yanında",f2:"Dillər: English, Türkçe, Azərbaycanca, Русский",f3:"ABŞ-da real biznes idarəetmə təcrübəsi",yrs:"10 il",
+sH:"Necə kömək edirik",sP:"Təhlillə başlayın, bizimlə bazara çıxın, sonra ABŞ tərəfinizi hər ay biz idarə edək.",s1t:"Bazara giriş təhlili",s1p:"Məhsulunuz Amerikaya hazırdırmı? Qaydalar, rüsumlar, rəqiblər, tam xərc və 90 günlük plan.",s2t:"ABŞ-da başlanğıc",s2p:"ABŞ şirkəti, EIN, bank hesabı, Amazon satıcı hesabı, brend qeydiyyatı, anbar və gömrük: başdan sona quraşdırma.",s3t:"Aylıq idarəetmə",s3p:"ABŞ tərəfinizi biz idarə edirik: ehtiyat, daşımalar, məhsul səhifələri, reklam və problemlər; hər ay aydın hesabat.",from:n=>"$"+n+"-dən başlayaraq",mo:"/ay",
+hH:"Necə işləyirik",st:[["Diaqnostika","Məhsulunuzu, qaydaları və xərcləri sizin dilinizdə müzakirə edirik."],["Quraşdırma","Şirkət, bank, Amazon, anbar və gömrük hazırlanır."],["Başlanğıc","İlk göndəriş, ingiliscə məhsul səhifələri və ilk reklamlar."],["İdarəetmə","Satış, ehtiyat və reklam hər ay izlənir, aydın hesabatla."]],
+wH:"Niyə WestYol",wP:"Amerika tərəfində hər iki dünyanı anlayan bir tərəfdaş.",w:[["Sizin dilinizdə danışırıq","Türk, Azərbaycan, rus və ingilis dilləri. Mədəniyyətinizi və iş üslubunuzu bilirik."],["Yerindəyik","Los-Ancelesdəyik, ABŞ-ın ən böyük limanlarının yanında."],["Təqdimat yox, real əməliyyat","ABŞ-da on il real biznes idarə etmişik."],["Lisenziyalı tərəfdaşlar","Lisenziya tələb edən işləri mühasiblər, vəkillər və gömrük brokerləri görür."]],
+oH:"Kimlərlə işləyirik",oP:"Amerika bazarına hazır qida, tekstil, ev məhsulları və kosmetika istehsalçıları.",c:["Türkiyə","Azərbaycan","Qazaxıstan","Özbəkistan","Qırğızıstan","Gürcüstan"],
+cH:"Məhsulunuz haqqında yazın",cP:"Adətən bir iş günü ərzində, sizin dilinizdə cavab veririk.",l1:"Adınız",l2:"Şirkət",l3:"Ölkə",l4:"E-poçt",l5:"Nə istehsal edirsiniz və bu gün harada satırsınız?",send:"Göndər",ok:"Təşəkkürlər! Mesajı e-poçtla göndərmək üçün klikləyin:",loc:"Los-Anceles, Kaliforniya"},
+ru:{nS:"Услуги",nH:"Как мы работаем",nW:"Почему мы",nC:"Контакты",h1:"Ваш путь на рынок США.",lede:"WestYol выводит компании из Турции, Азербайджана и Центральной Азии на рынок США: регистрация компании, Amazon, склад, таможня и продажи. Из Лос-Анджелеса, на вашем языке.",cta:"Бесплатный звонок",cta2:"Смотреть услуги",f1:"Работаем из Лос-Анджелеса, рядом с крупнейшими портами США",f2:"Языки: English, Türkçe, Azərbaycanca, Русский",f3:"Опыт управления реальным бизнесом в США",yrs:"10 лет",
+sH:"Чем мы помогаем",sP:"Начните с анализа, запуститесь с нами, а затем доверьте нам работу в США каждый месяц.",s1t:"Анализ выхода на рынок",s1p:"Готов ли ваш продукт к Америке? Правила, пошлины, конкуренты, полная себестоимость и план на 90 дней.",s2t:"Запуск в США",s2p:"Компания в США, EIN, банковский счёт, аккаунт продавца Amazon, регистрация бренда, склад и таможня под ключ.",s3t:"Ежемесячное управление",s3p:"Ведём вашу работу в США: запасы, поставки, карточки товаров, реклама и проблемы; понятный отчёт каждый месяц.",from:n=>"от $"+n.toLocaleString("ru-RU"),mo:"/мес",
+hH:"Как мы работаем",st:[["Диагностика","Обсуждаем продукт, правила и расходы на вашем языке."],["Настройка","Готовим компанию, банк, Amazon, склад и таможню."],["Запуск","Первая поставка, карточки товаров на английском и первая реклама."],["Управление","Ежемесячный контроль продаж, запасов и рекламы с понятным отчётом."]],
+wH:"Почему WestYol",wP:"Один партнёр на американской стороне, который понимает оба мира.",w:[["Говорим на вашем языке","Турецкий, азербайджанский, русский и английский. Понимаем вашу культуру и стиль ведения бизнеса."],["Мы на месте","В Лос-Анджелесе, рядом с крупнейшими портами США."],["Реальные операции, а не презентации","Десять лет управляли реальным бизнесом в США."],["Лицензированные партнёры","Лицензируемую работу выполняют бухгалтеры, юристы и таможенные брокеры."]],
+oH:"С кем мы работаем",oP:"Производители продуктов питания, текстиля, товаров для дома и косметики, готовые к рынку США.",c:["Турция","Азербайджан","Казахстан","Узбекистан","Кыргызстан","Грузия"],
+cH:"Расскажите о вашем продукте",cP:"Обычно отвечаем в течение рабочего дня, на вашем языке.",l1:"Имя",l2:"Компания",l3:"Страна",l4:"Email",l5:"Что вы производите и где продаёте сегодня?",send:"Отправить",ok:"Спасибо! Нажмите, чтобы отправить сообщение по почте:",loc:"Лос-Анджелес, Калифорния"}
+};
+const NAMES={en:"EN",tr:"TR",az:"AZ",ru:"RU"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let L="en";
+try{const s=localStorage.getItem("wy-lang");if(T[s])L=s;else{const n=(navigator.language||"en").slice(0,2);if(T[n])L=n}}catch(e){}
+
+function apply(l){
+  L=l;const t=T[l];document.documentElement.lang=l;
+  try{localStorage.setItem("wy-lang",l)}catch(e){}
+  document.querySelectorAll("[data-i]").forEach(el=>{if(typeof t[el.dataset.i]==="string")el.textContent=t[el.dataset.i]});
+  document.querySelectorAll(".price").forEach(el=>{el.textContent=t.from(+el.dataset.p)+(el.dataset.m?t.mo:"")});
+  document.querySelector(".facts div:nth-child(3) strong").textContent=t.yrs;
+  $("#steps").innerHTML=t.st.map(s=>`<li><div class="dot"></div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></li>`).join("");
+  $("#why4").innerHTML=t.w.map(s=>`<div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join("");
+  $("#chips").innerHTML=t.c.map(c=>`<span>${esc(c)}</span>`).join("");
+  $("#lang").innerHTML=Object.keys(T).map(k=>`<button type="button" data-l="${k}" aria-pressed="${k===l}">${NAMES[k]}</button>`).join("");
+  $("#ok").hidden=true;
+}
+$("#lang").addEventListener("click",e=>{const b=e.target.closest("button");if(b)apply(b.dataset.l)});
+
+$("#form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const body=`Name: ${v("#f-name")}\nCompany: ${v("#f-co")}\nCountry: ${v("#f-country")}\nEmail: ${v("#f-email")}\n\n${v("#f-msg")}`;
+  const href="mailto:toghrul@westyol.com?subject="+encodeURIComponent("WestYol enquiry: "+v("#f-co"))+"&body="+encodeURIComponent(body);
+  const ok=$("#ok");ok.hidden=false;
+  ok.innerHTML=`${esc(T[L].ok)} <a href="${esc(href)}">toghrul@westyol.com</a>`;
+});
+
+const map=$("#map");
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const draw=()=>{
+  const W=map.clientWidth,H=map.clientHeight;if(!W)return;
+  const narrow=W<560;
+  const P={la:[W*.07,H*.72],ist:[W*.66,H*.66],bak:[W*.78,H*.5],tas:[W*.88,H*.62],ala:[W*.96,H*.42]};
+  const route=`M${P.ala} L${P.tas} L${P.bak} L${P.ist} C${W*.5},${-H*.08} ${W*.22},${-H*.08} ${P.la}`;
+  let waves="";for(let y=H*.58;y<H;y+=16){let d=`M0 ${y}`;for(let x=0;x<=W;x+=40)d+=` q10 -5 20 0 t20 0`;waves+=`<path d="${d}" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="1.5"/>`}
+  const st=(k,lbl,dx,dy,anchor)=>`<circle cx="${P[k][0]}" cy="${P[k][1]}" r="${k==="la"?9:6}" fill="${k==="la"?"var(--route)":"#fff"}" stroke="var(--route)" stroke-width="3"/>`+(lbl?`<text x="${P[k][0]+dx}" y="${P[k][1]+dy}" text-anchor="${anchor}">${lbl}</text>`:"");
+  map.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">
+  <defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd08a"/><stop offset="1" stop-color="#ff7a45"/></linearGradient>
+  <clipPath id="hz"><rect width="${W}" height="${H*.72}"/></clipPath></defs>
+  <circle cx="${W*.07}" cy="${H*.72}" r="${Math.min(H*.42,W*.16)}" fill="url(#sun)" opacity=".9" clip-path="url(#hz)"/>
+  <rect y="${H*.72}" width="${W}" height="${H*.28}" fill="var(--sea2)"/>
+  ${waves}
+  <path id="rt" d="${route}" fill="none" stroke="var(--route)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+  <path d="${route}" fill="none" stroke="var(--route)" stroke-width="2" opacity=".55"/>
+  ${st("la","Los Angeles",14,-14,"start")}
+  ${st("ist",narrow?"":"Istanbul",-12,24,"end")}
+  ${st("bak",narrow?"":"Baku",0,-14,"middle")}
+  ${st("tas",narrow?"":"Tashkent",0,26,"middle")}
+  ${st("ala",narrow?"":"Almaty",-10,-14,"end")}
+  ${narrow?`<text x="${W*.97}" y="${H*.3}" text-anchor="end">Istanbul · Baku · Tashkent</text>`:""}
+  ${reduce?"":`<circle class="tok" r="7" fill="#fff" stroke="var(--route)" stroke-width="3"><animateMotion dur="7s" repeatCount="indefinite" path="${route}"/></circle>`}
+  </svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(map);
+apply(L);
+}
+</script>
+
+</body>
+</html>
